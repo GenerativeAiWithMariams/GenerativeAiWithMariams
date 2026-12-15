@@ -237,8 +237,6 @@ Whether it's developing AI applications, building RAG systems, creating intellig
 
 ## 📫 Let's Connect
 
-## 📫 Let's Connect
-
 - 💼 Upwork: [Hire Me](https://www.upwork.com/freelancers/~012612bc04003bbd8a?mp_source=share)
 - 💼 LinkedIn: [Connect with Me](https://www.linkedin.com/in/maryam-faiz-7a8259423/)
 - 📧 Email: maryamfaiz.genai@gmail.com
