@@ -43,7 +43,6 @@ I enjoy transforming manual business operations into intelligent, reliable, and 
 | 💡 Expertise | 🚀 Solutions |
 |---|---|
 | 🤖 Generative AI | Intelligent applications powered by LLMs |
-| 🧠 AI Agents | Agentic AI and multi-step AI workflows |
 | 📚 RAG Systems | Document intelligence and semantic search |
 | ⚙️ Make.com Automation | Complex multi-step business workflows |
 | 🔗 n8n Automation | AI-powered workflows and system integrations |
@@ -158,10 +157,8 @@ Adapted the GTM Sales Automation Pipeline for multiple brands, including Centhos
 | 🚀 Project | 📝 Description |
 |---|---|
 | 🤖 AI-Powered RAG Chatbot | Context-aware chatbot with semantic document search and source citations. |
-| 💬 Chat with SQL & MySQL Assistant | Converts natural language into SQL queries for database interaction. |
 | 🏥 Medical Appointment & FAQ Assistant | AI assistant for appointment scheduling and patient support. |
 | 📹 YouTube Video Summarizer | Generates concise summaries and insights from YouTube videos. |
-| ❤️ Heart Disease Prediction System | Deep learning model using Artificial Neural Networks (ANN). |
 
 ---
 
@@ -214,12 +211,11 @@ Adapted the GTM Sales Automation Pipeline for multiple brands, including Centhos
 - **Make.com Automation:** Complex business workflows, integrations, and end-to-end automation.
 - **n8n Automation:** AI-powered workflows and application integrations.
 - **RAG Development:** Context-aware AI assistants with document retrieval and semantic search.
-- **AI Agent Development:** Intelligent agents and multi-step automated workflows.
 - **Business Process Automation:** Automating repetitive tasks, sales processes, and customer operations.
 - **Email & Sales Automation:** Personalised outreach, reply detection, lead scoring, and follow-ups.
 - **API Development:** Scalable backend services using Python and FastAPI.
 - **System Integration:** Connecting business applications through APIs, webhooks, and automation platforms.
-- **Machine Learning & NLP:** Predictive models, text processing, and intelligent applications.
+
 
 ---
 
@@ -241,7 +237,10 @@ Whether it's developing AI applications, building RAG systems, creating intellig
 
 ## 📫 Let's Connect
 
+## 📫 Let's Connect
+
 - 💼 Upwork: [Hire Me](https://www.upwork.com/freelancers/~012612bc04003bbd8a?mp_source=share)
+- 💼 LinkedIn: [Connect with Me](https://www.linkedin.com/in/maryam-faiz-7a8259423/)
 - 📧 Email: maryamfaiz.genai@gmail.com
 - 🐙 GitHub: [GenerativeAiWithMariams](https://github.com/GenerativeAiWithMariams)
 
@@ -250,5 +249,5 @@ Whether it's developing AI applications, building RAG systems, creating intellig
   <br/><br/>
   <i>Keep Learning • Keep Building • Keep Innovating</i>
   <br/><br/>
-  <i>— Maryam Faiz 🤍</i>
+  <i>— Maryams🤍</i>
 </p>
