@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Maryam Faiz
 
-### AI Engineer | Business Automation | RAG | Python
+### AI Engineer | Make, n8n, Python, RAG
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00F72D&center=true&vCenter=true&width=700&lines=AI+Engineer;Make.com+Automation+Expert;Business+Process+Automation;Generative+AI+Developer;LLMs+%7C+RAG+%7C+AI+Agents;Python+%7C+FastAPI+%7C+n8n" />
